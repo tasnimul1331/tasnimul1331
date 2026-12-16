@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 196" width="630" height="196" role="img" aria-label="Project SkyPulse Weather: Cross-platform Flutter weather app with live hourly forecasts and GPS auto-location.">
+  <title>SkyPulse Weather</title>
+  <style>
+    
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAA0wABAAAAAAG1QAAAzSAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGkYbHhyJTAZgP1NUQVReAIEgEQgKnmiXWgt2AAE2AiQDgWgEIAWEPgcgDAcbNhajopySKiX752FMZM6HPVAZkam0LRYK4l9kn03oLlnZcZXtOItH8c7n+U/fpn/u7EJhZoUYJL5xpyKOWIWoUjdS968++VP/Mjfg4fv7du573xPbvfEmwJV2zQNtAt4Aazxax8MSS9chtuVt7SJCH77KQFHgwArExkC/FlX1sej89X9Qd9m/1nztvrvLzF6BWVXfVFX+yhpbtbf5mWRz2fQy9yn0CfAK5ICVCxQ+oiyw6lTWliX5ClthXIXV3czpSQE3BVKIXNdxFQcLg9d+++BAAAUAAIwV0RAbG5IoEUmRgjg4kDRpSIZMJFsukq8AIQCXKRO15yxywUIGIA4AQADOaQBTDJw3D0cGoElFnRULDXAtgdlNgKKzWbgvguT5YGsfNITix6kDJONwCk2CZHapMuTIla9QSQHpJX2WI1JHRETfZVKmpLFf2GfpmfQwi7KtFe8c5sRQmUyj3+iLOE37IZXsZAEi/hD84CNPu9dlR0V0WIEAxIKYMYSkNKukX2BjdhwSyPle/tmMzUU6Jz7DCkctDysLYt4ET2K546IeLKcVeffmIYxjQ5MW5halsXwZWF8mqy3iVMBGAimaQEgVVG9pNon9hWIRbUJWEkuf7VWHJ7K6Ms1SIwaJqE+Q+kZ8R4ipwgTL6+MV1FQ2Qx2DZup6lNIB6SCn7fxOI56mTroIRqqIZXdHse3+LCMrgFPTwmgzO3RiLoAljyWNacIySZlCx0chnzFwoccnFxVcNooASCKR4jnMQv4xVyRu9B5FyFaN4Cp/jvyAjdMZnctC95t102suEzPCsXahowr1JBH6mnCSc6EOhbjSgrFdZxJ1fh6xi59UCIqC1fAVErDYwXI1KWZh3/gdf1jYa+u95jXBjF00PE4UBNMa++1f6E5Jxs6rQH0rGvajVbMN3q1PciW4mukzizGP07CAKAgMS1zIqdGej9fSjNXghkW3jWw6oQvJyUfHYQK2yjIBLPQfTkPUxTSAgdX5eNLrghaAxxk25f9ihcB+glRhANp9+CYAK7N3AAYTmsXEGCCZBCjAFp1dEQLwLz6Z9GAR+1oms7BZUauAJTIdl9lRwTANMZ1sEi4xa5RUlB0GZL+w56cxVJlurvkWW8bFq0O3IRts+gNgqDTdTBWs2D+sS6+RiXGlAvGjjjjsgH322m2TjcQ3/G508hytGIUgUBx0R5wAkcYLAHk3gOm/IoAaoJ+ByELXMrCMHqxslNrVaAsiM6T45m4AxBs0Qc5KwWI1FH7prUDJUq26tdxSmCUcWrY34XSe7OCqXmJP1FI1e2VSopqjKSma7CdZLLJeqlnXlbyUWbPKmbJ4O4Yi1ohV3MNdQeG5WWw/XWiEo8VvkLSr5E0xVvQ6+K5iHi0E21kkxkpI7Cx8TZhaGUNiQluYdLssFyYVCgixVkWneXTigROeg0QtTiq4LJBFFO4L29IWrMjxCZl3Kv9mjo8HrhT1ZuuVuj7OJEHRLrnb5ecBQfs18kQ/alVv8vguGgN3u8SNa3Q/ym476mqx6sKiKzi35FqGkEsp/YT46ouLr9pnLrycGnJHH5InBO26vjEyOV9DME7csbPQMyccveq5FtbRS/kemTJcomTXnkMZ27vqWdfGPibxpoatni+AdneR0UdcJjwkZE68HDJeB5Su8pUcd/COCqqQOIkRO+B79wIxXckEYFABxiU9HxPkGSp7DZGY8Aqfn3s4VAu0NUPeeUgE+RCpu26YBepESUofgDabN4K6bcsvXm87XLog7XlmtwFVaHwZr3XDqyEIi4tzGeXd45VsceGScFxp8sOvHERuLr+4n3vooGWfn6vRCfkFieXAO6s6w3Uu3k+a9lMoVgv/lW1pC3bkBEWohC8swysy7BAxxAMXl9tnLk31u70q+s6oMFxXOHqYdh0RY4ew86CX3ko3fcCBWXDdJB5syudBUkHclsBmEEetHSeYDo0hLay5xXvHBsfs9WVe4a6nujYHA+nWBNhcShi/ryUQFK7TM5O3RWdmpXg2b1YPwOYf49ba5FnrSj0tpEOlJGwMkIBvLFadfBWKe8vNDC8nQfOFaz445l4WbHUO3JmXhES/ktbz+T3R848efnCl48Bf8teee+TQA2LsCJEO5c7C3mUJUXfo1qaHbwWrn/g1ROr9iodqezIzqZcYXDddREczpRFopqXhdCw0LWRlhyFPUDSO05CwEHRKSrkET2VH2nsBoduHDAUyLMZIGCwHwxhyHLm02URLYPj7zAV5t1dylscJzoRyFg4IdzZz3i9qTqXlBwYxmTO59xttVGzHzZLP4kZH/9bAeru35c2WFhlU6VTD6963/aKUCl1EPau0V/TqKPTuqBcVVOpeoVumCIRuv9HmSuUCDeXRXKl2WsqgabjeqCH0BnwaCN1+DGNSWZg0W9vBunPJ9hNkveRjxmKMXoUzOmwsSBcZC9IVgeq8wkwypF6jSEmDB3NamBuwHUy41CtkwGiP9sDPyyk1rqIUWanp8FJuS2MDRyezWhHIywT/x53lXnNnx4FOrlteedP6RGKN5ol2hGka1jRF7Kbq1RPt9bGmnOdWNw3SwCKrWlWHozQC/oi8uX6rLdfnWa/IPo1lwgSar6zv4fIJnWLu/v52Nd+rQzq5nnKSWfa1qZnJaU+BRaR1Gsl6ddrxt/mlZQbWq0dwJsaV20lYFnGO6GpTQoaaTe2pVFA6YjZBF39JTqZsy2xaFs55/EKP/LI+Po7CMFxHE3MIHYNjlFLCl/X1yAdVRVxep8gyIbeTS+s0EfXqlRm41InQrk490mlEbBjJRxw3ZqE2SBbBaLY0QpZ0aTh1QsgNUzGvLPtfptVIv+bxlbU92XgagZSO0EAdbF4B3F20lFsqQKfZuIxb1rJac+ER92gRCN3md7arGwdtep0rlu/vzrfFCUqOUToqAjzcieHrufKF+zgg3ObntF/yuM3eCgdatlvytcM30CfDgMTr0t/t4+qSYm+rLRygUQddpyStQlJaJkOsSopPQ5KkmI1a7lohPtWs6VPxSuMKydNmzXaKV4IQyvfI3rvApCdXooUPFqYLAs6U6jNgg6S1oAOHkJpOhT5cRQOBAAjuWKAhOaPWldNRWEamBNlMjHEtX3rfH0pqsYjjUyogEpgw6IL629VvRgWsvNVX0DHcmm8MCa1KOdt3vUkljBPXtPAhmJIkU8VJXhabqrLV7Ua9OcxGUIdgWswHShPR7GeoeMhqU1V/ddZitEa9OaCtwW7RMQu4BQv4BXe5uwypns2BJJHQrWsswkcIUqvAKC2RjybWoyv4sAcJ9eu2tFkG1Wxq727BoHcwwIew8lFITq1awxH1KK8ahOGvFhtlDSK5qgH4nJYt+1g0A8C2u9iiC+Xyhriih0nyMNvHFatxCySL0AtI/CUUvRSPXADXL+7Mosx6HKcxwkGeQfoCKSbQynTeLeveTn2tSe0mblKL5g9PIeo0ARNyWYoFKa53CTuXdFAjyz/ECgBgf+xeFvjdDD9wBbuiD9gEuafZ030q+3NkwBfxoffoAkZ72LjvdfszpafYU2dLQVYtyWvkdXx1yWf2szZrU/45+gIFiDh2tNOvLWkjGcD2z+4vDe4CiocSSZhIK2CJRIF2oVe6KBwtg7aXZk821XstZVuzU9kjLN/VUm983/Z9wyvT7kzD3mEW50vbsW3PlWYf/c9mswVlxHFnPDAmOZMDO2cOfaAtjdqtp2ZUXipJgsAp7l5ht2X/oC9IZ0t/w68LX8WD1mfpwOjEjhk5+cYkz6QKlJqdX5U0MVreMd3wZZsSl71s6ApQvsx1ZmVzublcdpYTrAw7wMxZciugWOH3HzG/8BB43wuJdJuwDhT9NED74WACJ8ANrCFZkzCxV+N/UDUuf44lKEP+nQlUsXf+fk2wKePe2/+CPul3iyR9BcC799UXIdrj6udfyngy80mf8MtMJgj+MOlsoMCxHAxqe2YTmixAUAc+CEEbX1OFbljEQwDzoBnS+HTH7IZzTQJYA9nmGXKawCAElM2WfHgbDqDDOCaV/72Lbsj/TUGzZICtqcJKVk2Fdnj+/4JoQdzfDNFij1htAJ9/NwAEmOAEi7uZ10CT1mooIUpChRXAw/7CnSTTezsZzQs7JZOc3Cmr0LHTJN2iHWZl8g4iQGE3yRwe0mUW/j7bwAErDOoXNmC+iLA+3Vp5tevWqUvEAu0iZhgR1m3AqMUGDRhUaYV2ndbpEzbCo92IUd2qPEOdKrpRrVrz04Y4htHagE0Ut2uGidbbVjpvkc0k75BNctscrWPVashrcDWgvQtj9i4zkrAetdZq6p1uHbKupjaipZVweiOGKt4Jqi/+Tt3Kiuu0qNK67ueqtnC+1fPNKCU5n1p8qAOQ8vdHfNRW+QgAAA==) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+  
+    svg { font-family: 'JetBrains Mono', monospace; }
+    .txt { fill: #F0F6FC; }
+    .mut { fill: #8B9DB8; }
+    .acc { fill: #38BDF8; }
+    
+    @keyframes cardIn {
+      0%, 2% { opacity: 0; transform: translateY(8px); }
+      10%, 85% { opacity: 1; transform: translateY(0); }
+      93%, 100% { opacity: 0; transform: translateY(4px); }
+    }
+    .pin { animation: cardIn 12s ease-out 0.54s infinite; }
+    .pd { animation: cardIn 12s ease-out infinite; }
+    .pd0 { animation-delay: 0.2s; } .pd1 { animation-delay: 0.32s; } .pd2 { animation-delay: 0.44s; }
+    .pd3 { animation-delay: 0.56s; } .pd4 { animation-delay: 0.68s; }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+      }
+      .pb, .nl, .role-fade, .crow, .stile, .sblk, .snum, .lsq, .lleg, .cg, .sk, .ps, .pin, .pd, .lbtn, .fbar, .fdone {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .bline { stroke-dashoffset: 0 !important; }
+      .nb, .sweep { opacity: 0 !important; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="195" rx="16" fill="#0A101D" stroke="#1C2A42" stroke-width="1"/>
+  
+  
+    <g class="pin">
+      <g transform="translate(32, 26) scale(0.9)">
+        <path d="M3 2.75A2.75 2.75 0 0 1 5.75 0h14.5a.75.75 0 0 1 .75.75v19.5a.75.75 0 0 1-.75.75H6.5a1.5 1.5 0 0 0-1.5 1.5v.25a.75.75 0 0 1-1.5 0V2.75zm2.75-1.25c-.69 0-1.25.56-1.25 1.25v16.12A2.99 2.99 0 0 1 6.5 18h13V1.5H5.75z" fill="#38BDF8"/>
+      </g>
+      <text x="62" y="42" font-size="18.5" font-weight="700" class="txt">SkyPulse Weather</text>
+      <text x="62" y="61" font-size="11.5" class="mut">skypulse-weather-app-flutter ↗</text>
+      <rect x="562" y="24" width="11" height="11" rx="2.5" fill="#153263" class="pd pd0"/><rect x="578" y="24" width="11" height="11" rx="2.5" fill="#3B82F6" class="pd pd1"/><rect x="594" y="24" width="11" height="11" rx="2.5" fill="#1D4ED8" class="pd pd2"/><rect x="578" y="40" width="11" height="11" rx="2.5" fill="#1D4ED8" class="pd pd3"/><rect x="594" y="40" width="11" height="11" rx="2.5" fill="#38BDF8" class="pd pd4"/>
+      <text x="32" y="96" font-size="13" class="txt" opacity="0.92">Cross-platform Flutter weather app with live hourly</text>
+      <text x="32" y="116" font-size="13" class="txt" opacity="0.92">forecasts and GPS auto-location.</text>
+      <line x1="32" y1="132" x2="594" y2="132" stroke="#1C2A42" stroke-width="1" opacity="0.7"/>
+      <circle cx="39" cy="156" r="5.5" fill="#00B4AB"/>
+      <text x="53" y="160.5" font-size="12.5" font-weight="700" class="txt">Dart</text>
+      
+      <rect x="529.2" y="144" width="64.8" height="24" rx="6" fill="#10192B" stroke="#1E2E4A" stroke-width="1"/>
+      <text x="561.6" y="159.5" text-anchor="middle" font-size="11" class="mut">Mobile</text>
+    
+      <rect x="440.80000000000007" y="144" width="80.4" height="24" rx="6" fill="#10192B" stroke="#1E2E4A" stroke-width="1"/>
+      <text x="481.00000000000006" y="159.5" text-anchor="middle" font-size="11" class="mut">REST API</text>
+    
+      <rect x="360.20000000000005" y="144" width="72.6" height="24" rx="6" fill="#10192B" stroke="#1E2E4A" stroke-width="1"/>
+      <text x="396.50000000000006" y="159.5" text-anchor="middle" font-size="11" class="mut">Flutter</text>
+    
+    </g>
+  
+</svg>

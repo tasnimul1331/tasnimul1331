@@ -1,0 +1,153 @@
+{
+  "username": "tasnimul1331",
+  "fullName": "Tasnimul Hasan",
+  "shortName": "TASNIMUL",
+  "role": "Software Engineer · Flutter, Backend, AI/ML & IoT",
+  "location": "Dhaka, Bangladesh",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "top": 0.16,
+    "left": 0.17,
+    "width": 0.66,
+    "height": 0.66
+  },
+  "theme": {
+    "name": "SWE Electric Blue",
+    "light": {
+      "card": "#F3F7FD",
+      "border": "#CFE0F5",
+      "tile": "#E6EFFB",
+      "tileBorder": "#C9DCF4",
+      "text": "#0B192E",
+      "muted": "#546A85",
+      "accent": "#2563EB",
+      "accentBright": "#1D4ED8",
+      "squares": ["#E3EEF9", "#B4D4FA", "#60A5FA", "#2563EB", "#1E40AF"],
+      "portrait": ["#E3EEF9", "#C5DDFC", "#93C5FD", "#60A5FA", "#3B82F6", "#1D4ED8", "#172E6E"]
+    },
+    "dark": {
+      "card": "#0A101D",
+      "border": "#1C2A42",
+      "tile": "#10192B",
+      "tileBorder": "#1E2E4A",
+      "text": "#F0F6FC",
+      "muted": "#8B9DB8",
+      "accent": "#38BDF8",
+      "accentBright": "#60A5FA",
+      "squares": ["#131E33", "#153263", "#1D4ED8", "#3B82F6", "#38BDF8"],
+      "portrait": ["#131E33", "#142A54", "#1B408C", "#2563EB", "#3B82F6", "#60A5FA", "#BAE6FD"]
+    }
+  },
+  "about": [
+    {
+      "message": "shipping METERLY & BottleResult for LofiStack Hackathon 2026",
+      "date": "today"
+    },
+    {
+      "message": "graduated B.Sc. in CSE (3.71 CGPA) — State University of BD",
+      "date": "Sep 2026"
+    },
+    {
+      "message": "shipped Home-E: Flutter + ESP32 + Python ML smart home thesis",
+      "date": "2026"
+    },
+    {
+      "message": "showcased AutoParts marketplace app at Techtron 2025, UAP",
+      "date": "2025"
+    },
+    {
+      "message": "solved 100+ DSA problems & joined ICPC 2023 Online Preli",
+      "date": "2023–24"
+    },
+    {
+      "message": "init: multi-track SWE across Flutter, Java/Node.js, ML & IoT",
+      "date": "2022"
+    }
+  ],
+  "stack": [
+    { "name": "Java", "slug": "java", "color": "#EA2D2E" },
+    { "name": "Dart", "slug": "dart", "color": "#0175C2" },
+    { "name": "Python", "slug": "python", "color": "#3776AB" },
+    { "name": "JavaScript", "slug": "javascript", "color": "#F7DF1E" },
+    { "name": "TypeScript", "slug": "typescript", "color": "#3178C6" },
+    { "name": "C", "slug": "c", "color": "#A8B9CC" },
+    { "name": "PHP", "slug": "php", "color": "#777BB4" },
+    { "name": "MySQL", "slug": "mysql", "color": "#4479A1" },
+    { "name": "Flutter", "slug": "flutter", "color": "#02569B" },
+    { "name": "Node.js", "slug": "nodedotjs", "color": "#5FA04E" },
+    { "name": "Express", "slug": "express", "color": "#8899AA" },
+    { "name": "React", "slug": "react", "color": "#61DAFB" },
+    { "name": "Next.js", "slug": "nextdotjs", "color": "#94A3B8" },
+    { "name": "Laravel", "slug": "laravel", "color": "#FF2D20" },
+    { "name": "Firebase", "slug": "firebase", "color": "#DD2C00" },
+    { "name": "ESP32", "slug": "espressif", "color": "#E7352C" }
+  ],
+  "projects": [
+    {
+      "name": "METERLY",
+      "repo": "LSH26-T010-P10",
+      "url": "https://github.com/tasnimul1331/LSH26-T010-P10",
+      "description": "Prepaid electricity intelligence advisor built on BERC tariff slabs for LofiStack 2026.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Next.js", "BERC Slabs", "Vercel"]
+    },
+    {
+      "name": "BottleResult",
+      "repo": "LSH26-T010-P08",
+      "url": "https://github.com/tasnimul1331/LSH26-T010-P08",
+      "description": "Transparent, QR-verified school result processing and automated GPA engine.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Full-Stack", "QR Verify", "Vercel"]
+    },
+    {
+      "name": "Dhaka Air Quality ML",
+      "repo": "5-ML-model-dhaka-air-quality",
+      "url": "https://github.com/tasnimul1331/5-ML-model-with-using-dataset-dhaka-air-quality-2000-2025-synthetic-dataset-",
+      "description": "Benchmarking 5 machine learning models across 25 years of Dhaka air quality data.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["scikit-learn", "ML", "Data"]
+    },
+    {
+      "name": "SkyPulse Weather",
+      "repo": "skypulse-weather-app-flutter",
+      "url": "https://github.com/tasnimul1331/skypulse-weather-app-flutter",
+      "description": "Cross-platform Flutter weather app with live hourly forecasts and GPS auto-location.",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "tags": ["Flutter", "REST API", "Mobile"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "tasnimul-hasan.vercel.app",
+      "url": "https://tasnimul-hasan.vercel.app",
+      "slug": "vercel",
+      "color": "#38BDF8"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@tasnimul1331",
+      "url": "https://github.com/tasnimul1331",
+      "slug": "github",
+      "color": "#60A5FA"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/tasnimulhasan11",
+      "url": "https://linkedin.com/in/tasnimulhasan11",
+      "slug": "linkedin",
+      "color": "#0A66C2"
+    },
+    {
+      "label": "Email",
+      "handle": "hasantasnimul36@gmail.com",
+      "url": "mailto:hasantasnimul36@gmail.com",
+      "slug": "gmail",
+      "color": "#EA4335"
+    }
+  ]
+}
